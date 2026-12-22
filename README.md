@@ -46,7 +46,7 @@ No diretório `src`, rode o comando `npm run coverage`.
 
 <div align="center">
 
-<img src="./screenshots/tic-tac-toe.gif" />
+<img src="./screenshots/screenshot-01.png" />
 
 </div>
 
